@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 512px;
+    font-family: "DM Sans", "Sigmar", sans-serif;
+    background-color: #191D7B;
+}
+
+.bg-blue {
+    background-color: #5865F2;
+}
+
+.txt-white {
+    color: white;
+}
+
+.description h1 {
+    color: white;
+    text-align: center;
+    font-family: "Sigmar", sans-serif;
+    padding: 0px 100px;
+    text-transform: uppercase;
+    line-height: 100%;
+    margin-top: 65px;
+}
+
+.description p {
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    padding: 0px 80px;
+}
+
+nav {
+    margin: 0 65px;
+}
+
+button {
+    font-size: 1.2em;
+    width: 382px;
+    height: 50px;
+    border-radius: 10px;
+    border: 0px;
+    display: block;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.card {
+    background-image: url(../Assets/img/background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+    padding: 50px 20px;
+    margin: 0 50px;
+    margin-top: 65px;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.card img {
+    position: absolute;
+    top: -48px;
+    left: 45px;
+}
+
+h1 {
+    font-family: "Sigmar", sans-serif;
+    color: white;
+    text-align: left;
+    line-height: 100%;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+p {
+    color: white;
+    text-align: left;
+}
+
+video {
+    margin: 0 35px;
+    margin-top: 20px;
+    border-radius: 20px;
+    align-items: center;
+}
