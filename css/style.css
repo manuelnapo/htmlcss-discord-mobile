@@ -8,6 +8,10 @@ html {
     background-color: white;
 }
 
+main {
+    padding: 0 35px;
+}
+
 body {
     width: 512px;
     font-family: "DM Sans", "Sigmar", sans-serif;
@@ -27,9 +31,10 @@ body {
     color: white;
     text-align: center;
     font-family: "Sigmar", sans-serif;
-    padding: 0px 100px;
+    margin: 0px 75px;
     text-transform: uppercase;
-    line-height: 100%;
+    line-height: 1;
+    letter-spacing: 1px;
     margin-top: 65px;
 }
 
@@ -37,7 +42,8 @@ body {
     color: white;
     text-align: center;
     margin-top: 20px;
-    padding: 0px 80px;
+    padding: 0 50px;
+    font-size: 1em;
 }
 
 nav {
@@ -45,40 +51,45 @@ nav {
     margin: 0 auto;
 }
 
-button {
+.btn {
     font-size: 1.2em;
-    width: 300px;
-    height: 50px;
+    width: 350px;
+    height: 55px;
     border-radius: 10px;
     border: 0px;
     display: block;
     margin-top: 15px;
     cursor: pointer;
+    text-align: center;
+    line-height: 55px;
+    text-decoration: none;
 }
 
+
 .card {
-    background-image: url(../Assets/img/background.png);
+    background: linear-gradient(180deg, #5561EA, #373B9B);
     background-repeat: no-repeat;
     background-size: cover;
-    border-radius: 20px;
-    padding: 50px 20px;
-    margin: 0 50px;
+    border-radius: 35px;
+    padding: 50px 35px;
     margin-top: 65px;
-    position: relative;
     margin-bottom: 20px;
+    position: relative;
 }
 
 .card img {
     position: absolute;
     top: -48px;
-    left: 45px;
+    left: 50%;
+    translate: -50% 0;
 }
 
 h1 {
     font-family: "Sigmar", sans-serif;
     color: white;
     text-align: left;
-    line-height: 100%;
+    line-height: 1;
+    letter-spacing: 2px;
     margin-bottom: 10px;
     text-transform: uppercase;
 }
@@ -86,11 +97,12 @@ h1 {
 p {
     color: white;
     text-align: left;
+    font-size: 1.1em;
 }
 
 video {
-    margin: 0 35px;
+    display: block;
+    width: 100%;
     margin-top: 20px;
-    border-radius: 20px;
-    align-items: center;
+    border-radius: 35px;
 }
